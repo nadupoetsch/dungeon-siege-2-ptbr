@@ -2,7 +2,9 @@
 
 Tradução gratuita e não oficial da campanha de **Dungeon Siege II** e da expansão **Broken World** para Windows de 64 bits.
 
-**Versão 1.0.0 em preparação.** O instalador será disponibilizado em [Releases](https://github.com/nadupoetsch/dungeon-siege-2-ptbr/releases). O botão verde **Code** baixa a documentação, não a tradução.
+**[Baixar a versão 1.0.0 — instalador, guia e hashes](https://github.com/nadupoetsch/dungeon-siege-2-ptbr/releases/tag/v1.0.0)**
+
+Na seção **Assets**, escolha o instalador `.exe`. O botão verde **Code** baixa a documentação, não a tradução.
 
 ## Antes de instalar
 
