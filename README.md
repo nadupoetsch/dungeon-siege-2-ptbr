@@ -4,7 +4,9 @@ Tradução gratuita e não oficial da campanha de **Dungeon Siege II** e da expa
 
 **[Baixar a versão 1.0.0 — instalador, guia e hashes](https://github.com/nadupoetsch/dungeon-siege-2-ptbr/releases/tag/v1.0.0)**
 
-Na seção **Assets**, escolha o instalador `.exe`. O botão verde **Code** baixa a documentação, não a tradução.
+No GitHub, escolha o instalador `.exe` na seção **Assets**. O botão verde **Code** baixa a documentação, não a tradução.
+
+[Baixar o pacote ZIP no Nexus Mods](https://www.nexusmods.com/dungeonsiegeii/mods/201) · [Ver a tradução em jogo no YouTube](https://www.youtube.com/watch?v=guCCqo7Zln4)
 
 ## Antes de instalar
 
